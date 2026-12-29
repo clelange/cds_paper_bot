@@ -15,6 +15,10 @@ class TestFormatTitle(object):
         [
             ("Analysis at $\\sqrt s=13 TeV$", "Analysis at √(s) = 13 TeV"),
             ("\\sqrt s", "√(s)"),
+            ("sqrts=13TeV", "√(s) = 13 TeV"),
+            ("Data at $sqrts$ and $\\sqrts$", "Data at √(s) and √(s)"),
+            ("Values of (sqrts), sqrts", "Values of (√(s)), √(s)"),
+            ("presqrts and sqrtsuffix", "presqrts and sqrtsuffix"),
             ("Analysis  of process $x \\rightarrowy$", "Analysis of process x → y"),
             ("$x__s$", "x_s"),
             ("x →y", "x → y"),

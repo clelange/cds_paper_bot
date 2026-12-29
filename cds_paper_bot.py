@@ -459,7 +459,7 @@ def format_title(title):
     logger.info("Formatting title.")
     logger.info(title)
     title = title.replace("\\sqrt s", "\\sqrt{s}")
-    title = title.replace(" sqrts ", " \\sqrt{s} ")
+    title = re.sub(r"(?<![\w\\])\\?sqrts\b", r"\\sqrt{s}", title)
     title = title.replace(" \\bar{", "\\bar{")
     title = title.replace("\\smash[b]", "")
     title = title.replace("\\smash [b]", "")
