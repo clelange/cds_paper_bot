@@ -24,6 +24,8 @@ class TestFormatTitle(object):
             ("$t \\overline t$", "tt"),
             ("\\overline xy", "xy"),
             ("Bethe--Bloch", "Bethe–Bloch"),
+            ("ℓ^+ℓ^−ℓ′^+ℓ′^− at 139 fb^−1", "ℓ⁺ℓ⁻ℓ′⁺ℓ′⁻ at 139 fb⁻¹"),
+            ("x − y, μ^- and μ^−", "x − y, μ⁻ and μ⁻"),
             ("Bethe---Bloch", "Bethe—Bloch"),
             ("Energies of 15keV and MeV, 6eV", "Energies of 15 keV and MeV, 6 eV"),
             ("13TeV", "13 TeV"),
@@ -650,7 +652,7 @@ class TestFormatTitle(object):
             ),
             (
                 "Search for New Phenomena in Dijet Events using 139 fb$^{−1}$ of $pp$ collisions at $\\sqrt{s}$ = 13TeV collected with the ATLAS Detector",
-                "Search for New Phenomena in Dijet Events using 139 fb^−1 of pp collisions at √(s) = 13 TeV collected with the ATLAS Detector",
+                "Search for New Phenomena in Dijet Events using 139 fb⁻¹ of pp collisions at √(s) = 13 TeV collected with the ATLAS Detector",
             ),
             (
                 "Search for long-lived, massive particles in events with a displaced vertex and a displaced muon in $pp$ collisions at $\\sqrt{s} = 13$ TeV with the ATLAS detector",
@@ -702,7 +704,7 @@ class TestFormatTitle(object):
             ),
             (
                 "Search for top quark decays t\\rightarrowHq with 36 fb^{−1} of pp collision data at \\sqrt{s} = 13 TeV with the ATLAS detector",
-                "Search for top quark decays t → Hq with 36 fb^−1 of pp collision data at √(s) = 13 TeV with the ATLAS detector",
+                "Search for top quark decays t → Hq with 36 fb⁻¹ of pp collision data at √(s) = 13 TeV with the ATLAS detector",
             ),
             (
                 "Measurements of inclusive and differential cross-sections of $t\\bar{t}\\gamma$ production in leptonic final states in a fiducial volume at $\\sqrt{s}=13~\\text{TeV}$ in ATLAS",

@@ -394,7 +394,7 @@ def read_html(html_url, experiment=None, feed_id=None, identifier=None):
 def convert_to_unicode(text):
     """Convert some standard sub- and superscripts to unicode."""
     # Check https://github.com/svenkreiss/unicodeit in the long run
-    unicode_text = text
+    unicode_text = text.replace("^−", "^-")
     unicode_text = unicode_text.replace("_S^0", "⁰_S ")
     unicode_text = unicode_text.replace("^0_S", "⁰_S ")
     # s quarks
